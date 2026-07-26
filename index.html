@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; direction: ltr; background-color: #f8f9fa; }
+        h2 { color: #333; text-align: left; }
+        form { background: #ffffff; padding: 20px; border-radius: 8px; max-width: 400px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .input-box { margin-bottom: 15px; }
+        .input-box label { display: block; margin-bottom: 5px; font-weight: bold; color: #555; }
+        .input-box input { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #007bff; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; width: 100%; font-size: 16px; }
+        button:hover { background: #0056b3; }
+        #resultBox { margin-top: 20px; background: #e9ecef; padding: 15px; border-radius: 8px; max-width: 400px; display: none; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        #resultBox p { margin: 8px 0; border-bottom: 1px solid #dee2e6; padding-bottom: 5px; color: #333; }
+        span { font-weight: bold; color: #007bff; }
+    </style>
+</head>
+<body>
+
+    <h2>task 1 js</h2>
+
+    <form id="myForm">
+        <div class="input-box">
+            <label>Text Input:</label>
+            <input type="text" id="txtData" required>
+        </div>
+        <div class="input-box">
+            <label>Number Input:</label>
+            <input type="number" id="numData" required>
+        </div>
+        <div class="input-box">
+            <label>Date Input:</label>
+            <input type="date" id="dateData" required>
+        </div>
+        <div class="input-box">
+            <label>File Input:</label>
+            <input type="file" id="fileData" required>
+        </div>
+        <div class="input-box">
+            <label>Video Input:</label>
+            <input type="file" id="videoData" accept="video/*" required>
+        </div>
+        <div class="input-box">
+            <label>Audio Input:</label>
+            <input type="file" id="audioData" accept="audio/*" required>
+        </div>
+        <button type="submit">Submit </button>
+    </form>
+
+    <div id="resultBox">
+        <h3>My Data:</h3>
+        <p>Text:<span id="viewText"></span></p>
+        <p>Number: <span id="viewNumber"></span></p>
+        <p>Date: <span id="viewDate"></span></p>
+        <p>File: <span id="viewFile"></span></p>
+        <p>Video: <span id="viewVideo"></span></p>
+        <p>Audio: <span id="viewAudio"></span></p>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
